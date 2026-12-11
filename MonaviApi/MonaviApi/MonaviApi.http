@@ -1,0 +1,6 @@
+@MonaviApi_HostAddress = http://localhost:5187
+
+GET {{MonaviApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

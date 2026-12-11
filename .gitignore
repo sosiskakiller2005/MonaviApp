@@ -1,0 +1,61 @@
+
+# ==============================
+# .NET / ASP.NET Core
+# ==============================
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+TestResults/
+*.log
+
+# ==============================
+# Visual Studio
+# ==============================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==============================
+# JetBrains Rider
+# ==============================
+.idea/
+*.sln.iml
+
+# ==============================
+# Configuration and secrets
+# ==============================
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/secrets.json
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Databases and backups
+# ==============================
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.bak
+*.dump
+
+# ==============================
+# Coverage
+# ==============================
+coverage/
+coverage.*
+
+# ==============================
+# Operating systems
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
