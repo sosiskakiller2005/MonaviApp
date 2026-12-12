@@ -1,0 +1,4 @@
+﻿namespace MonaviApi.Dtos.Subcategories
+{
+    public record SubcategoryDto(int Id, string Name, int CategoryId);
+}
