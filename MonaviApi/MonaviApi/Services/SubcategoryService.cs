@@ -1,7 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using MonaviApi.Data;
-using MonaviApi.Dtos.Categories;
 using MonaviApi.Dtos.Subcategories;
 using MonaviApi.Models;
 
@@ -11,7 +10,17 @@ namespace MonaviApi.Services
     {
         public async Task<GetSubcategoriesResponse> GetSubcategoriesAsync()
         {
-            List<SubcategoryDto> subCategories = await context.Subcategories.Select(c => new SubcategoryDto(c.Id, c.Name, c.CategoryId)).ToListAsync();
+            List<SubcategoryDto> subCategories = await (
+                from subcategory in context.Subcategories
+                join category in context.Categories
+                    on subcategory.CategoryId equals category.Id
+                select new SubcategoryDto(
+                    subcategory.Id,
+                    subcategory.Name,
+                    category.Name
+                )
+            ).ToListAsync();
+
             return new GetSubcategoriesResponse(subCategories);
         }
         public async Task<bool?> DeleteSubcategoryAsync(int id)

@@ -7,6 +7,8 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddDbContext<DataContext>(o => o.UseNpgsql(builder.Configuration.GetConnectionString("MonaviDb")));
 builder.Services.AddScoped<CategoryService>();
+builder.Services.AddScoped<SubcategoryService>();
+builder.Services.AddScoped<MonaviApi.Services.ServiceProvider>();
 if (builder.Environment.IsDevelopment())
 {
     builder.Services.AddCors(options =>
