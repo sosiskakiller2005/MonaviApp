@@ -1,0 +1,61 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Prata&display=swap");
+@import "tailwindcss";
+
+:root {
+  --monavi-red: #41031b;
+  --monavi-white: #f9f5f1;
+  --monavi-pink: #e6c6c7;
+
+  --font-prata: "Prata", serif;
+  --font-manrope: "Manrope", sans-serif;
+
+  font-family: var(--font-manrope);
+  font-size: 16px;
+  line-height: 145%;
+  color: var(--monavi-red);
+  background: var(--monavi-white);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-manrope);
+}
+
+h1,
+h2 {
+  font-family: var(--font-prata);
+  font-weight: 400;
+  color: var(--monavi-red);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+}
