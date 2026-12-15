@@ -1,7 +1,13 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Prata&display=swap");
 @import "tailwindcss";
+@utility scrollbar-hide {
+  scrollbar-width: none;
 
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
 :root {
   --monavi-red: #41031b;
   --monavi-white: #f9f5f1;
@@ -20,6 +26,10 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {

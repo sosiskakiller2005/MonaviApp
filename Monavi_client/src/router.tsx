@@ -16,7 +16,7 @@ export const router = createBrowserRouter([
       { path: "main", element: <MainPage /> },
       { path: "contacts", element: <ContactsPage /> },
       { path: "cosmetology", element: <CosmetologyPage /> },
-      { path: "hair", element: <HairPage /> },
+      { path: "services/hair", element: <HairPage /> },
       { path: "*", element: <NotFoundPage /> },
       { path: "services", element: <ServicesPage /> },
     ],
